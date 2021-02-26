@@ -15,5 +15,7 @@
 </html>
 ```
 ## git下載
-
 git push
+失敗時
+進入老師的網頁ccc.programmermedia.org
+更改ssh
