@@ -55,6 +55,7 @@ contains    a lot of picture
 </html>
 ```
 示意圖：
+
 ![沒有圖片](https://lh3.googleusercontent.com/agQgvwrm4qPscsU6eVQINNClwsNLE4El-Gusvyx6nvOzr7_385_1FgZOjkKB1fZQdjflFqLUelL2dx54hGiGJ-FZjTnhURYJlMh65H3TAIrYBzyzfAd4AtTi1jAX3i9oPA_sOJ8F4XWp4CR7xJBhcFHdvM48H3PIgUJx4Ow6Go-3MGbMlPip5W4tOyMRij0tMs6QESLxuGSnRZ3SrcqBTa5tzzZv6JYxGqk8EF5F8IAPHFfQV04P5QLxJLy0BRp35SZ4o7oDPsVZuhfA70Q27LhTrKz5eq8pI34_3vL0mFBHQPHsCZGm5YyI7WeagO8wpxGG_FtC0qrKhTT2ANW38q5Eoa8K8yUFIYR0bUfsOZ9ZIR-VAujRBojLHT3xw4V0LN2K11xelABVEWBNwimVnCbRvEbEJh6sgr90oacmaoUstUInDNgijaBXIE0GqEcpLSLIBxn1GUmnWHSi_OIpfIW6oRV66U0dP6hpaT5EjMqh2GRu_Dj86pGPWEvBAP4sfbsLCFfvHEwOZOWYqeg0RQQJdhN9aW6g34pVXHXABQEtIWFeJJE2sh65UumJjzSDWYIsyiad2NeA3BlJDhv-Bzun3yd-_XFCXG77xUUMbLSeKbEFtYqNaz8y1PbYtdJLhxRj1YtQJgOFY90WA2cDNApyUGGwePVuuZLAuf1UF-ahUG0US7Vb3LZKPhez=w570-h233-no?authuser=0)
 
 ## FORMAT  字型設計
@@ -112,4 +113,70 @@ Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lo
 </html>
 ```
 示意圖：
+
 ![沒有圖片](https://lh3.googleusercontent.com/KmG_lgGlwFR08ArgA6evV8XMMDKKNaFh14LQT4NjQigfpRYPNSk4PkpmBG70Zp0iwarhliZ592JrdUjPX5lRc9ktT3j-Nkwqlau-jVg_0MmHwS_zoSNOcroqWR1YfppU8n0ijX6CJFW2tp7hOspgE9Tgrw2-u78v09fxgZbap00Doo70uIfj9jKx-PIKe07jZIOCRI_fVitTlsPEOflrQx3FWO8WGoX_3lYi3VqAZ_17NRLSBCEKv6QA-XD1y2GBkV_0ArTmlnV9USKQhTSVDz6kda2F4ggR5g9fWROZCd2grYMhCc3Z5VynhivmDKN8JAs75HAIL-1wK5rtpdKIuggdl7zEyM1SdJXwKbNjreqZQtD78lu-IKs31EDWEM_CKlKoRn3JvA3i0FzaipcMkzve5A0r2tYoKIMdyplKOT-ihSBe3OQV9rohPVVLFicdANt72Ru7ngdUXzIf3z3UlyHYlG1S4Z_RsFMLWMiS-gbQXclp2h_ZGUVW0fgPkBw6ERo6-sOxZKxa3Y7vTbnFk4Q6gGe30gvpIXCWHo0CYMAvQkk1jdrl43IB6-PnhAdJWvGS5JgNMjxINxc_e8aisuroKRlb0nTjCndngJdlSl_JjoXowiUD5-Q7huo8Zmlr2Jfx4FYfme-dlcXMxwJIgRKCXh9pR_IyqWVz4LiXq0ZT6QBPOMGbrBXOjc7r=w531-h372-no?authuser=0)
+
+
+## css 對於所有相同目標使用
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+h1 {
+  color: red;
+  font-family: verdana;
+  font-size: 200%;
+
+}
+p  {
+  color: rgb(20 220 66);
+  font-family: courier;
+  font-size: 120%;
+}
+</style>
+</head>
+<body>
+
+<h1>h1字體與顏色</h1>
+<p>p字體與顏色</p>
+
+</body>
+</html>
+```
+
+
+示意圖：
+
+![沒有圖片](https://lh3.googleusercontent.com/cVM2iRNUinO8_LArCUDMplvLsDn-99pS2ljkDBrfYrYnB5LzT2tHonp0sN2SYiGD84tBRpRC7tUIMW_kO8kZIwZizljCdY27_Zas-CTXdSQ1UL4xInPFgtKqUoI5Q9gLrwFlKBvC7iO6yqD9kZ69oWxv7BMS_aTOWPKgQHzn_wImYVvWBONo_sE5cAJ3503ebURRWJMacI4xvrtB7ZKW5Iyjgp3E0gDrdY00bSJN8Rx9_DvWdrzV1K7sQL_0CutxbuS73IRUqCOB1crhTcri9EdxwAn0j7wajyz-O21vt5bP7Pz0db_iU9IDiVy-SoIcAziTrD3t6YWdkdq5LaCYei9L8taUp_qUh02Ye-i9lz69zMvLPFDIE0bmB5pIq_1Y75UzDJkkVo7waQwhJafA8X-4O6ZCtP6NhXUXNeOYpvtm1dCtlfV8xV2LmuaO9ZBWMz1mN1L047lHLhBHbIZHVMoOhfM7wM40a5mG7ep9XI5besPAPMIsIdM56HUgDY1o3gWIexzI6VpxakyMzov4RZvanJkx48ozGP8i2zwQ3UrRqzY9eGXiLwxz5enqbA5bfrqPq3ORyyr7gsRq4DXc6GFhfduqSlCKF_BonBstYScOhETQhYcni2mtxj2Gtas7GMuaghrYq9IGEEjQmSoz1lmxd6CKaCd5H7Xo1DjSRWPIunl35ZJkoJiDVtNZ=w362-h194-no?authuser=0)
+
+border是最外圈的，padding是中間的框框，margin是最內圈。
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p {
+  border: 2px solid powderblue;
+  padding: 40px;
+  margin: 50px;
+}
+</style>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+```
+
+示意圖：
+
+![沒有圖片](https://lh3.googleusercontent.com/B2pCFpksTBAeuWPoo1-h0NTwr3WrATPLzVoiWP4RgnXPxpVPZXHRGikm3Vy8cWNjdcaW8sCEg040YjAap_GdxSiJBt2OOOaWf349Xuq7fCBBtqCqLaR1Re8ML3X6lK-i4fXWWgoRkMzumxlwrS67JHrQb24OPb1Cyi4Ct7Xm_YrK9NRNnp7nxdVxnHfpb9_RVnmhFQm1250hXaBS0CZiObYOwON2YB68T3E37_1oWG3RiMqYHZc_aNWVSmRLJeU44iPjYEFLO7LLwlPV3pb4HpG29YvdE-jmddPkvOoXDhLoe5Yr_Dby1L5Cqz5QAi0lS1JxjMsZ1J2DC9vzIqiUu9GsMestlQNG7ahV7wN55VZqwqZxw2geivVow4S8LWqFcuUhZeEeYoW16Q-KT_slcHbWXrrltfjc11Lsl4EEdohitm2TkttzhXqgttvNs7joO_htcHJl70BcFZfZM33f71VY-7cHiFolPuYudvl3rPt8OWNTgoktMYch_VCWarOPEwjMn9oPHqyLXLY7HowxN2Phfh96lGmj8lW8-fqC-inDz1NrP0kvBcsic4q2jxha6AmB8I3v785_FKDfkS9wHkwzPUFmqmKe93Z8gaObhljddtExG-wFHpHya75nVmn4C2wieXW-49oHyo-y0MP7PpVzKjivfPa8g58QDN6lUMqVWMJ7--JiQNUtYRU8=w504-h663-no?authuser=0)
