@@ -2,9 +2,10 @@
 ## 網頁設計: style
 
 Use color for text colors  <P>
+Use background-color for background color <p>
 Use font-family for text fonts   <P>
-Use font-size for text sizes   <P>
-Use text-align for text alignment   <P>
+Use font-size for text sizes   8px or 300%<P>
+Use text-align for text alignment(對齊)  right or left   <P>
 ```html
 <!DOCTYPE html>
 <html>
@@ -18,17 +19,18 @@ Use text-align for text alignment   <P>
 </html>
 
 ```
-
+示意圖：
+![沒有圖片](https://lh3.googleusercontent.com/48KNgAFKMZfqqdmPovlwA4bsaCtTIFJxTe6GjPLogO62FL36ie7KYUBsrwl4b435IwyPSN53-1sJbiyMBMkhnOw4jifoX0edHnSf8jUs-9bTJtqPBns9ragO61A_YnXJ0G_1UKnTxb4-wwC2yN07HXhZCmc3Ze9qQZgRTqVSqX2uyAMiDOF6plkptaycsqObyuHx-cBwjLypz-euGwP-PhjB3NTssHQAtFdwJfsXyrb8FQVYeV-RgJEgBlo0j0w7l1sa-kOJf6RKdfXZGxSgNDFYnEDl5FHH2-cHPkb2zDenwxvRuZRZxtUX9AcqRw9DvSCcsW8NAxIBRyypN3t7qoK3ThubAVBvZaIQLeknnkQ3yYhaf820DSxJupzDTpW4uckRUrCOV5Bja5TVz4ySh4cR8s3C0mTFcDP5fqNIhqQVkYTDQbn8_aR7iko9UP4dSxKp03ol5ihkcj64HeFUC9sjTrEy_BGlbpY2Wyxnk8ej0Hj0Y-ZjLGmHh8XNOkdt1372dlsLkqc5pbGIqpsKfhw1X8i3mYG1YGd3ipJQ-9zev9lzG95ozVydCqB3nSt1iS7AWdn9wQlknIUBazzOGgkeG2mYo89-p8hucsvHEGW8FXiH75KH3n0PiVqxN4fjufpDym6fGUJIvRwV53yCnoZRrkfMREic-44air1-x8vshpdsLcRNk79qxPZk=w366-h270-no?authuser=0)
 
 ## 引號重要性
 
 如需使用中間有空白鍵之斷句，使用""將所述文字包起來，將不會出錯。
 
 
-##  段落與文字
+##  段落與文字 
 
-使用<pre></pre>將所要保持原樣之文字包起來
-使用<p></p>強制換行,製造出段落感
+使用"pre"將所要保持原樣之文字包起來
+使用"p"強制換行,製造出段落感
 
 ```html
 <!DOCTYPE html>
@@ -52,5 +54,62 @@ contains    a lot of picture
 </body>
 </html>
 ```
+示意圖：
+![沒有圖片](https://lh3.googleusercontent.com/agQgvwrm4qPscsU6eVQINNClwsNLE4El-Gusvyx6nvOzr7_385_1FgZOjkKB1fZQdjflFqLUelL2dx54hGiGJ-FZjTnhURYJlMh65H3TAIrYBzyzfAd4AtTi1jAX3i9oPA_sOJ8F4XWp4CR7xJBhcFHdvM48H3PIgUJx4Ow6Go-3MGbMlPip5W4tOyMRij0tMs6QESLxuGSnRZ3SrcqBTa5tzzZv6JYxGqk8EF5F8IAPHFfQV04P5QLxJLy0BRp35SZ4o7oDPsVZuhfA70Q27LhTrKz5eq8pI34_3vL0mFBHQPHsCZGm5YyI7WeagO8wpxGG_FtC0qrKhTT2ANW38q5Eoa8K8yUFIYR0bUfsOZ9ZIR-VAujRBojLHT3xw4V0LN2K11xelABVEWBNwimVnCbRvEbEJh6sgr90oacmaoUstUInDNgijaBXIE0GqEcpLSLIBxn1GUmnWHSi_OIpfIW6oRV66U0dP6hpaT5EjMqh2GRu_Dj86pGPWEvBAP4sfbsLCFfvHEwOZOWYqeg0RQQJdhN9aW6g34pVXHXABQEtIWFeJJE2sh65UumJjzSDWYIsyiad2NeA3BlJDhv-Bzun3yd-_XFCXG77xUUMbLSeKbEFtYqNaz8y1PbYtdJLhxRj1YtQJgOFY90WA2cDNApyUGGwePVuuZLAuf1UF-ahUG0US7Vb3LZKPhez=w570-h233-no?authuser=0)
+
+## FORMAT  字型設計
+
+<b> - Bold text    <p>
+<strong> - Important text   <p>
+<i> - Italic text    <p>
+<em> - Emphasized text  <p>
+<mark> - Marked text  <p>
+<small> - Smaller text  <p>
+<del> - Deleted text  <p>
+<ins> - Inserted text  <p>
+<sub> - Subscript text  <p>
+<sup> - Superscript text  <p>
 
 
+## Quotation  段落配置
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>Browsers usually indent blockquote elements.</p>
+
+<blockquote cite="https://www.nqu.edu.tw/cht/index.php?">
+這是金門大學
+</blockquote>
+
+</body>
+</html>
+```
+
+示意圖：
+
+![沒有圖片](https://lh3.googleusercontent.com/XWz0NRYFsunjrz3agCst76towU6fiaT_tii4rFoUB5--R54DsaSWGb2JNXbpLL1gFI2Zt_yN_axOkJjPcoje57RTaMiScv5qWnbhh1MW1bKLp2dv_c-l7xfUNiEcNLM2Iwcserluct72OdZX8OVOv1JOaCjz4XK-ZF6PNBT1AxTrLTmc2nv6Vlddy3dq7WnA52L-UqsESZBlizSFdnvRUQthcdSj0y6X8ducmiILeK2-zeKSfAo3G1yiXhorHDs2Gr0WQgariBYUghuOrNOUQsapBQj8O7CfDoDiiDdPcTuFPbEIpVCRkb76Pb_n-WtQ_-VtSGyl5WEgZi9FxIlYFgeH2D7RuD98CKQPlFJvxBsajeACYzIIvTipxuAvR6djHR-va90e0_ZGJw-lSCRE32ApfaKYj6XJvwgYXH6yTgtaYZhrqC4pj2GZYCMXI_nsWnE8ULOo4OEF5HYTSyMLxgBKuqPrTeUW0u_Po9Jg0pA6jYwtjzKSj3eSsrEajMVui7qHwon5fXPX2vMoZJC5BR6uMUYhrZpuy_rf565w-dE-f_XmH3hW3xITRlW0DRfqpbKNVMnKbS9ZoRKEq6D1MMO2mwxr8aDJdGvL4T6obqRa2k5otW__qF2vIeadXgXCxEv1BT7-p_doqK8C9hX7P65C_35PWPGSSmN4T5UeaRuXjuoeOsUL477wJtti=w385-h139-no?authuser=0)
+
+## color 不同顏色色碼
+
+```html
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="background-color:DodgerBlue;">Hello World</h1>
+<h1 style="background-color:rgb(255 23 58);">Hello World</h1>
+<h1 style="background-color:hsl(88, 52% , 66%);">Hello World</h1>
+<p style="background-color:Tomato;">
+Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
+Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+</p>
+
+</body>
+</html>
+```
+示意圖：
+![沒有圖片](https://lh3.googleusercontent.com/KmG_lgGlwFR08ArgA6evV8XMMDKKNaFh14LQT4NjQigfpRYPNSk4PkpmBG70Zp0iwarhliZ592JrdUjPX5lRc9ktT3j-Nkwqlau-jVg_0MmHwS_zoSNOcroqWR1YfppU8n0ijX6CJFW2tp7hOspgE9Tgrw2-u78v09fxgZbap00Doo70uIfj9jKx-PIKe07jZIOCRI_fVitTlsPEOflrQx3FWO8WGoX_3lYi3VqAZ_17NRLSBCEKv6QA-XD1y2GBkV_0ArTmlnV9USKQhTSVDz6kda2F4ggR5g9fWROZCd2grYMhCc3Z5VynhivmDKN8JAs75HAIL-1wK5rtpdKIuggdl7zEyM1SdJXwKbNjreqZQtD78lu-IKs31EDWEM_CKlKoRn3JvA3i0FzaipcMkzve5A0r2tYoKIMdyplKOT-ihSBe3OQV9rohPVVLFicdANt72Ru7ngdUXzIf3z3UlyHYlG1S4Z_RsFMLWMiS-gbQXclp2h_ZGUVW0fgPkBw6ERo6-sOxZKxa3Y7vTbnFk4Q6gGe30gvpIXCWHo0CYMAvQkk1jdrl43IB6-PnhAdJWvGS5JgNMjxINxc_e8aisuroKRlb0nTjCndngJdlSl_JjoXowiUD5-Q7huo8Zmlr2Jfx4FYfme-dlcXMxwJIgRKCXh9pR_IyqWVz4LiXq0ZT6QBPOMGbrBXOjc7r=w531-h372-no?authuser=0)
