@@ -5,7 +5,7 @@ Use color for text colors  <P>
 Use background-color for background color <p>
 Use font-family for text fonts   <P>
 Use font-size for text sizes   8px or 300%<P>
-Use text-align for text alignment(對齊)  right or left   <P>
+Use text-align for text alignment(對齊)  right or left and center  <P>
 ```html
 <!DOCTYPE html>
 <html>
@@ -149,7 +149,7 @@ p  {
 
 示意圖：
 
-![沒有圖片](https://lh3.googleusercontent.com/cVM2iRNUinO8_LArCUDMplvLsDn-99pS2ljkDBrfYrYnB5LzT2tHonp0sN2SYiGD84tBRpRC7tUIMW_kO8kZIwZizljCdY27_Zas-CTXdSQ1UL4xInPFgtKqUoI5Q9gLrwFlKBvC7iO6yqD9kZ69oWxv7BMS_aTOWPKgQHzn_wImYVvWBONo_sE5cAJ3503ebURRWJMacI4xvrtB7ZKW5Iyjgp3E0gDrdY00bSJN8Rx9_DvWdrzV1K7sQL_0CutxbuS73IRUqCOB1crhTcri9EdxwAn0j7wajyz-O21vt5bP7Pz0db_iU9IDiVy-SoIcAziTrD3t6YWdkdq5LaCYei9L8taUp_qUh02Ye-i9lz69zMvLPFDIE0bmB5pIq_1Y75UzDJkkVo7waQwhJafA8X-4O6ZCtP6NhXUXNeOYpvtm1dCtlfV8xV2LmuaO9ZBWMz1mN1L047lHLhBHbIZHVMoOhfM7wM40a5mG7ep9XI5besPAPMIsIdM56HUgDY1o3gWIexzI6VpxakyMzov4RZvanJkx48ozGP8i2zwQ3UrRqzY9eGXiLwxz5enqbA5bfrqPq3ORyyr7gsRq4DXc6GFhfduqSlCKF_BonBstYScOhETQhYcni2mtxj2Gtas7GMuaghrYq9IGEEjQmSoz1lmxd6CKaCd5H7Xo1DjSRWPIunl35ZJkoJiDVtNZ=w362-h194-no?authuser=0)
+![沒有圖片](https://lh3.googleusercontent.com/cVM2iRNUinO8_LArCUDMplvLsDn-99pS2ljkDBrfYrYnB5LzT2tHonp0sN2SYiGD84tBRpRC7tUIMW_kO8kZIwZizljCdY27_Zas-CTXdSQ1UL4xInPFgtKqUoI5Q9gLrwFlKBvC7iO6yqD9kZ69oWxv7BMS_aTOWPKgQHzn_wImYVvWBONo_sE5cAJ3503ebURRWJMacI4xvrtB7ZKW5Iyjgp3E0gDrdY00bSJN8Rx9_DvWdrzV1K7sQL_0CutxbuS73IRUqCOB1crhTcri9EdxwAn0j7wajyz-O21vt5bP7Pz0db_iU9IDiVy-SoIcAziTrD3t6YWdkdq5LaCYei9L8taUp_qUh02Ye-i9lz69zMvLPFDIE0bmB5pIq_1Y75UzDJkkVo7waQwhJafA8X-4O6ZCtP6NhXUXNeOYpvtm1dCtlfV8xV2LmuaO9ZBWMz1mN1L047lHLhBHbIZHVMoOhfM7wM40![沒有圖片](https://lh3.googleusercontent.com/1PATpK0V2DVSU7XPBFKKZY64oWvTDheuJcEpV7fGwAV-1j7GnG_m6vm3MimFOOxdE8MnO1j1QWFUFahyLaLoNLnogRC4TyudWCTkNOmPK-GNHUnS-lIJvDHfbdFLS0amQEX3hBbOimMKXu8819zoBitrU74x0Rv-3F65G2pLDAPwCpXO8yYT5RO-EnlnRH-oanYfM5DYBejXdJZ6VkqbFPGJbEHiSOCJyPZzn2fElLrWkij6vlwQIDI5gguQxEo0X2kAi8J6MabMSr26pjj-4H1cu3wICZi0kVDe_AMlibUcnosxTrTameY5njdVHqMyNtLgvee-qHV5P1wUfGpYMuCz-5opZBHsuGxtj2RfJwHFnQME4at1mOvnTTiBTTaeVjWExhO2uBEhYZ287kJYSWbdTrE25hwC53q5mtrv1NYVcAeqP3zZWa3K-BAM2dP4-_gpWd0_jEwra7qNB0iDZhpVF7DCxjplJtTa2a666tu01JWIhPuseYKePcS1WcSH-yaqVU5MjqFk1zGIGRgWz6uyHSH2XAoSdcenOVAe24vIr0o27d-_d_0yJ1aZd6kCzYTQxnzIJadUzXw5PXmSWyDzrqHoqhfJbOGqKvAqv-nLuZtQibjzDn1MHO-HxxtXiz9uxP87V9D3Oc34iFj_ucyt3HqBh6qhTCt9IcFPCKapFGIR3ZzVFj8S1D1l=w530-h484-no?authuser=0)a5mG7ep9XI5besPAPMIsIdM56HUgDY1o3gWIexzI6VpxakyMzov4RZvanJkx48ozGP8i2zwQ3UrRqzY9eGXiLwxz5enqbA5bfrqPq3ORyyr7gsRq4DXc6GFhfduqSlCKF_BonBstYScOhETQhYcni2mtxj2Gtas7GMuaghrYq9IGEEjQmSoz1lmxd6CKaCd5H7Xo1DjSRWPIunl35ZJkoJiDVtNZ=w362-h194-no?authuser=0)
 
 border是最外圈的，padding是中間的框框，margin是最內圈。
 
@@ -186,3 +186,78 @@ p {
 ## html使用符號
 
 <a href="https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/533294/">連結點此 </a>
+
+
+## 圖片超連結
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>HTML Image</h2>
+<a href="https://www.nintendo.tw/switch/new_super_mario_bros_u_deluxe/pc/action/?nt_redirect_referrer=https%3A%2F%2Fwww.google.com%2F&rd">
+<img src="https://www.nintendo.tw/switch/new_super_mario_bros_u_deluxe/files/img/main/chara_mario.png" alt="no" width=300px height=300px></a>
+
+</body>
+</html>
+``` 
+
+示意圖：
+
+![沒有圖片](https://lh3.googleusercontent.com/ZYBV4aMcMgRBOrUBCDxeg6zHpEWZMUlh_ttp7fR5Kgteeaoa3aErZ9bwIFGaUV3T1b5_uyPaB4TI21fe7HlzqWP97UMeUf6w2W9aUk1B2PQavgGr1IYUt6fEOs7KAgeLurPLB85d1devDLnqT3brr86U9rJxt5dgoHylLL3RwPsvLVHqH1gTDkHKJSeNxgdpcBIyICH7ySopl3oKfSnw0AdtiEo5o-t3sBh9lDPtQA3Y76rVBAjnvngCxGNCKwUx5-2aIT977JVG9nqlpIO1fBdJidxX8oYmKpWShmIfvI0feqd9v4oDt_4IUkbFdYvU7wQp3sXXyr0Pk-4jX79dE_GB6HHVOiBC-3qxtGRS5sDi5oRvbwLzbOINMBLv4JPL3Fl_0gLl1xNbCtd9tpT7gNsyBhhsRgJSyoE3hjtS6kDLAQhKL5pz-fnSNiDo5ltnONdcLs2XGp9ke0jQ1PQqnEpHba2xIOUlNLzQcxKRP25OV9RfZOEqqFaR11QKxCV77J7ftzzCUeWyCyY5ADdZ1tV_ZLODSMD6RrDaAvzrgcPqKQ_-Z5iGoqR1i0L5FjzXgnELMw83gAdhsJ75sTWRu7AQZQ_KKCwcqHgQH_PfCgs_BeSWT6Qakq-1krrTxvK-cDuOKYBFp_7oDKScGMsa9IG7qS5V2UdTHD93ZeFWa2tOPSfAFFXyqsSjP_-R=w467-h504-no?authuser=0)
+
+指定位置
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Image Maps</h2>
+<p>Click on the computer, the phone, or the cup of coffee to go to a new page and read more about the topic:</p>
+<img src="workplace.jpg" alt="Workplace" usemap="#workmap" width="400" height="379">
+
+<map name="workmap">
+  <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+  <area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">
+ <area shape="circle" coords="337,300,44" alt="Cup of coffee" href="coffee.htm">
+</map>
+</map>
+
+</body>
+</html>
+```
+
+選擇方形或圓形，設定座標(方形需兩個點左下右上)(圓形需一個點和半徑)可以指定點到哪會有連結
+
+
+## 標籤和選單
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>定義視窗</h2>
+<p><strong>請選擇</strong> 勾選(複選):</p>
+
+<form action="/action_page.php">
+  <input type="checkbox" id="status1" name="status1" value="studnet">
+  <label for="vehicle1"> 我是學生</label><br>
+  <input type="checkbox" id="status2" name="status2" value="working">
+  <label for="vehicle2"> 我有工作</label><br>
+  <input type="checkbox" id="status3" name="status3" value="retire">
+  <label for="vehicle3"> 我已退休</label><br><br>
+  <input type="submit" value="提交">
+</form> 
+
+</body>
+</html>
+
+```
+示意圖：
+
+![沒有圖片](https://lh3.googleusercontent.com/09HlEQMOXemzD3GsmVKiQZAy1XBUe8GLw_bNwoxNJLyMxbvGdpcASOWOWndjQDbpKXp1wtUADFXJz4GVYMiMV0YrwoY4k-1rmgbi_sVc7GkWHoebuG9oJbarDJDjVlomJhCQP_4KoESbvOwtKf3iMtmwgaltV90ZWfHD8MB1h0mGYxO2A2vf9tStovkGHrcQjubvWgd5WPC3UBKLHIl8j3keNYiiIDU53-jIhHVEid5zy0dIVfhbD4We7daQZekDk5vSQQ-eDWPu_dyC1b5NAOg10I33JH34M1SFbMGQ7Iruwj1i6lNKn7jPxIz8MMqGSPPTNEZfM3QSRZeYHVIWIDsQDOw2H14JajbcOGtjI6GoZ5PyT5j0YzfT8-zzTDH5A0h6RW5r2_0S8ACLUDZbax-f4ixolpMkrEd-Q_4F5zLeEbeZJsfjuuuewFoQiCtPsRfUuUoIPSSgreW2FjCNzJtKsNazebbRw0FPyZ2iqe6jKXTGknIhDSmQoDMBdVcMHSCyZzbc7Ni3fRLduFpbLqpa4fjLYwhrhQTNqI2Mwe6o03JuB5P37BhfoSsjlaDay5loA8EqAR62DcHHThEalEtGDPGGCX9uq7R0yfblIWZUN6EqeAKyckIZRpb6U10s7RSYKLG-XCOGYxdmazcjAOZn-4iVKtW94Alki_uC52hEtA9nNmZFcmmxp0hv=w332-h317-no?authuser=0)
+
+點選提交(勾選1和2)
+
+![沒有圖片](https://lh3.googleusercontent.com/1PATpK0V2DVSU7XPBFKKZY64oWvTDheuJcEpV7fGwAV-1j7GnG_m6vm3MimFOOxdE8MnO1j1QWFUFahyLaLoNLnogRC4TyudWCTkNOmPK-GNHUnS-lIJvDHfbdFLS0amQEX3hBbOimMKXu8819zoBitrU74x0Rv-3F65G2pLDAPwCpXO8yYT5RO-EnlnRH-oanYfM5DYBejXdJZ6VkqbFPGJbEHiSOCJyPZzn2fElLrWkij6vlwQIDI5gguQxEo0X2kAi8J6MabMSr26pjj-4H1cu3wICZi0kVDe_AMlibUcnosxTrTameY5njdVHqMyNtLgvee-qHV5P1wUfGpYMuCz-5opZBHsuGxtj2RfJwHFnQME4at1mOvnTTiBTTaeVjWExhO2uBEhYZ287kJYSWbdTrE25hwC53q5mtrv1NYVcAeqP3zZWa3K-BAM2dP4-_gpWd0_jEwra7qNB0iDZhpVF7DCxjplJtTa2a666tu01JWIhPuseYKePcS1WcSH-yaqVU5MjqFk1zGIGRgWz6uyHSH2XAoSdcenOVAe24vIr0o27d-_d_0yJ1aZd6kCzYTQxnzIJadUzXw5PXmSWyDzrqHoqhfJbOGqKvAqv-nLuZtQibjzDn1MHO-HxxtXiz9uxP87V9D3Oc34iFj_ucyt3HqBh6qhTCt9IcFPCKapFGIR3ZzVFj8S1D1l=w530-h484-no?authuser=0)
