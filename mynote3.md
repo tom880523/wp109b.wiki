@@ -14,20 +14,20 @@ body {
 }
 
 h1 {
-  color: white;
+  color: blue;
   text-align: center;
 }
 
 p {
   font-family: verdana;
-  font-size: 20px;
+  font-size: 30px;
 }
 </style>
 </head>
 <body>
 
-<h1>My First CSS Example</h1>
-<p>This is a paragraph.</p>
+<h1>hello</h1>
+<p>ya</p>
 
 </body>
 </html>
@@ -42,14 +42,14 @@ body > 主視窗
 <style>
 #para1 {
   text-align: center;
-  color: red;
+  color: yellow;
 }
 </style>
 </head>
 <body>
 
-<p id="para1">Hello World!</p>
-<p>This paragraph is not affected by the style.</p>
+<p id="para1">good</p>
+<p>no!</p>
 
 </body>
 </html>
@@ -63,14 +63,14 @@ body > 主視窗
 <style>
 .center {
   text-align: center;
-  color: red;
+  color: blue;
 }
 </style>
 </head>
 <body>
 
-<h1 class="center">Red and center-aligned heading</h1>
-<p class="center">Red and center-aligned paragraph.</p> 
+<h1 class="center">blue and center-aligned heading</h1>
+<p class="center">blue and center-aligned paragraph.</p> 
 
 </body>
 </html>
@@ -85,3 +85,17 @@ class可以套在多個，id盡量套一個，套兩次會誤用id
 使用* -> 對於所有節點 <br/>
 ex:h1.www <br/>
 必須同時符合 h1 , www才會顯示
+## css儲存3地點
+1.外部:使用.css文件放入
+2.標頭:使用head加入css定義
+3.句中:使用style加入css的各種要素
+## 背景透明度
+使用opacity:x(0.0~1)來加入 <br/>
+使用rgb的方式 background:rgb(0,128,0,(0.0~1))
+## 背景圖片
+需要慎選圖片，使用url加入背景圖片 <br/>
+background-repeat: repeat-x;僅x重複 <br/>
+background-repeat: no-repeat;不重複 <br/>
+background-position: right top;指定圖片右上角 <br/>
+background-attachment: fixed;圖片位置固定 <br/>
+background-attachment: scroll;圖片跟隨滑鼠滾輪滾動 <br/>
