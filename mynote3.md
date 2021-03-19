@@ -90,8 +90,8 @@ ex:h1.www <br>
 2.標頭:使用head加入css定義
 3.句中:使用style加入css的各種要素
 ## 背景透明度
-使用opacity:x(0.0~1)來加入 <br>
-使用rgb的方式 background:rgb(0,128,0,(0.0~1))
+使用opacity:x(0->1)來加入 <br>
+使用rgb的方式 background:rgb(0,128,0,(0.0->1))
 ## 背景圖片
 需要慎選圖片，使用url加入背景圖片 <br>
 background-repeat: repeat-x;僅x重複 <br>
@@ -155,5 +155,5 @@ div.sticky {
 ## combinators
 div ~ p:在div外的所有<p>套用
 div + p:在div框框外的第一個<p>套用
-div   p:在div中有<p>類型即套用。外面可加，例如:div  p{<h1><p>ddd</p></h1>}
+div   p:在div中有<p>類型即套用。外面可加，例如:div  p{<h1><p>ddd</p></h1>} <br>
 div > p:在div中單獨的<p>類型即套用
