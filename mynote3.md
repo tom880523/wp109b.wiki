@@ -33,5 +33,52 @@ p {
 </html>
 
 ```
-body > 主視窗
- 統一設計h1 對所有h1下指令  
+body > 主視窗   
+統一設計x 對所有x下指令  
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#para1 {
+  text-align: center;
+  color: red;
+}
+</style>
+</head>
+<body>
+
+<p id="para1">Hello World!</p>
+<p>This paragraph is not affected by the style.</p>
+
+</body>
+</html>
+```
+用#鎖定，後用id來使用，如上程式碼
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.center {
+  text-align: center;
+  color: red;
+}
+</style>
+</head>
+<body>
+
+<h1 class="center">Red and center-aligned heading</h1>
+<p class="center">Red and center-aligned paragraph.</p> 
+
+</body>
+</html>
+```
+用.鎖定，用class來啟用
+class可以套在多個，id盡量套一個，套兩次會誤用id
+
+## 老師的小統整
+無  tag  ->h p a    # -> id  . -> class
+ex:h1.www <br/>
+必須同時符合 h1 , www才會顯示
