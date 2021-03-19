@@ -80,7 +80,7 @@ class可以套在多個，id盡量套一個，套兩次會誤用id
 
 ## 老師的小統整
 無  tag  ->h p a   <br/> 
-# -> id  <br/> 
+ # -> id  <br/> 
 . -> class  <br/> 
 ex:h1.www <br/>
 必須同時符合 h1 , www才會顯示
