@@ -41,6 +41,7 @@ Navigation Bar 利用之前所學，合併美術來美化網站
 使用[target]下方含有target的標示行套用target的效果<br>
 使用[target=_bg]下方含有target的標示且後方有=_bg行套用指定的效果<br>
 使用[title~="flower"]下方含有title的物件屬性若文字後方有flower則物件套用指定的效果<br>
-
+* transition
+transition-delay 會延遲後進行動作，transition執行後面動作EX:transition:width 10px.
 
 
